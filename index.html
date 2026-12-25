@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Jeopardy Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>JEOPARDY!</h1>
+    <div id="roundTitle">ROUND 1</div>
+  </header>
+
+  <!-- Scoreboard -->
+
+<!-- SCOREBOARD -->
+  <div id="scores">
+  
+    <div class="team">
+      <input id="team1Name" value="Team 1">
+      <div class="score" id="score1">$0</div>
+      <button onclick="adjustScore(1, 100)">+</button>
+      <button onclick="adjustScore(1, -100)">−</button>
+    </div>
+  
+    <div class="team">
+      <input id="team2Name" value="Team 2">
+      <div class="score" id="score2">$0</div>
+      <button onclick="adjustScore(2, 100)">+</button>
+      <button onclick="adjustScore(2, -100)">−</button>
+    </div>
+  
+    <div class="team">
+      <input id="team3Name" value="Team 3">
+      <div class="score" id="score3">$0</div>
+      <button onclick="adjustScore(3, 100)">+</button>
+      <button onclick="adjustScore(3, -100)">−</button>
+    </div>
+  
+  </div>
+
+
+  <!-- Game board -->
+  <main id="board"></main>
+
+  <!-- BLITZ QUESTION SCREEN -->
+
+ 
+<!-- BLITZ QUESTION SCREEN -->
+
+<section id="blitzBox" class="hidden">
+
+  <h1 class="blitzTitle">BLITZ ROUND!</h1>
+
+  <h2 id="blitzTileValue"></h2>
+
+  <div id="blitzTeamSelection">
+
+  <h3>WHICH TEAM GOES FIRST?</h3>
+
+  <button onclick="selectBlitzTeam(1)">TEAM 1</button>
+
+  <button onclick="selectBlitzTeam(2)">TEAM 2</button>
+
+  <button onclick="selectBlitzTeam(3)">TEAM 3</button>
+
+</div>
+
+  <h3 id="blitzTeamName"></h3>
+
+  <div id="blitzProgress">
+    QUESTION 1 OF 5
+  </div>
+
+  <div id="blitzQuestion"></div>
+
+  <div id="blitzMessage"></div>
+
+  <!-- Optional question image -->
+  <img id="blitzQuestionImage" alt="Blitz question image">
+
+  <!-- Move through the five questions -->
+  <button
+    id="blitzNextButton"
+    onclick="nextBlitzQuestion()">
+    NEXT QUESTION
+  </button>
+<!-- HOST CHOOSES THE NEXT TEAM -->
+
+<div id="blitzNextTeamButton" class="hidden">
+
+  <h3>WHICH TEAM GOES NEXT?</h3>
+
+  <button onclick="startNextBlitzTeam(1)">
+    TEAM 1
+  </button>
+
+  <button onclick="startNextBlitzTeam(2)">
+    TEAM 2
+  </button>
+
+  <button onclick="startNextBlitzTeam(3)">
+    TEAM 3
+  </button>
+
+</div>
+
+  <!-- Finish after all teams have tried -->
+  <button
+    id="blitzFinishButton"
+    class="hidden"
+    onclick="finishBlitz()">
+    FINISH BLITZ
+  </button>
+
+</section>
+
+  
+  <!-- Question screen -->
+  <section id="questionBox" class="hidden">
+
+    <h2 id="category"></h2>
+
+    <div id="question"></div>
+
+    <img id="questionImage" alt="Question image">
+
+    <div id="answer"></div>
+
+    <img id="answerImage" alt="Answer image">
+
+    <div class="controls">
+      <button onclick="showAnswer()">Reveal Answer</button>
+    </div>
+
+    <div class="scoringArea">
+    
+      <h3>SCORE THIS QUESTION</h3>
+    
+      <div class="scoringRow">
+        <span id="questionTeam1">Team 1</span>
+        <div>
+          <button class="correctButton" onclick="score(1, 1)">✓</button>
+          <button class="incorrectButton" onclick="score(1, -1)">✕</button>
+        </div>
+      </div>
+    
+      <div class="scoringRow">
+        <span id="questionTeam2">Team 2</span>
+        <div>
+          <button class="correctButton" onclick="score(2, 1)">✓</button>
+          <button class="incorrectButton" onclick="score(2, -1)">✕</button>
+        </div>
+      </div>
+    
+      <div class="scoringRow">
+        <span id="questionTeam3">Team 3</span>
+        <div>
+          <button class="correctButton" onclick="score(3, 1)">✓</button>
+          <button class="incorrectButton" onclick="score(3, -1)">✕</button>
+        </div>
+      </div>
+    
+    </div>
+
+
+
+    <button class="backButton" onclick="closeQuestion()">
+      Back to Board
+    </button>
+
+  </section>
+
+  <!-- Round transition -->
+  <section id="roundTransition" class="hidden">
+    <h1 id="transitionTitle">DOUBLE JEOPARDY!</h1>
+    <h2 id="transitionSubtitle">ROUND 2</h2>
+    <p id="transitionMessage">
+      All questions are now worth DOUBLE!
+    </p>
+    <button id="startRoundButton" onclick="startRound2()">
+      START ROUND 2
+    </button>
+  </section>
+
+  
+<!-- FINAL JEOPARDY -->
+
+<section id="finalJeopardy" class="hidden">
+
+  <!-- STEP 1: TITLE -->
+  <div id="finalStep1">
+    <h1 class="finalTitle">FINAL JEOPARDY!</h1>
+    <button onclick="nextFinalStep()">CONTINUE</button>
+  </div>
+
+  <!-- STEP 2: CATEGORY -->
+  <div id="finalStep2" class="hidden">
+    <h1 id="finalCategory"></h1>
+    <button onclick="nextFinalStep()">REVEAL QUESTION</button>
+  </div>
+
+  <!-- STEP 3: QUESTION -->
+  <div id="finalStep3" class="hidden">
+    <h2 id="finalQuestionText"></h2>
+    <img id="finalQuestionImage" alt="Final Jeopardy question image">
+    <button onclick="nextFinalStep()">REVEAL ANSWER</button>
+  </div>
+
+  <!-- STEP 4: ANSWER AND SCORING -->
+  <div id="finalStep4" class="hidden">
+
+    <h2 id="finalAnswer"></h2>
+
+    <img id="finalAnswerImage" alt="Final Jeopardy answer image">
+
+    <hr>
+
+    
+<h2>FINAL SCORE ADJUSTMENTS</h2>
+
+    <div class="finalTeam">
+      <h3 id="finalTeam1Name">Team 1</h3>
+      <div class="score" id="finalScore1">$0</div>
+    
+      <button onclick="adjustScore(1, 100)">+ $100</button>
+      <button onclick="adjustScore(1, -100)">- $100</button>
+      <button onclick="adjustScore(1, 500)">+ $500</button>
+      <button onclick="adjustScore(1, -500)">- $500</button>
+    </div>
+    
+    <div class="finalTeam">
+      <h3 id="finalTeam2Name">Team 2</h3>
+      <div class="score" id="finalScore2">$0</div>
+    
+      <button onclick="adjustScore(2, 100)">+ $100</button>
+      <button onclick="adjustScore(2, -100)">- $100</button>
+      <button onclick="adjustScore(2, 500)">+ $500</button>
+      <button onclick="adjustScore(2, -500)">- $500</button>
+    </div>
+    
+    <div class="finalTeam">
+      <h3 id="finalTeam3Name">Team 3</h3>
+      <div class="score" id="finalScore3">$0</div>
+    
+      <button onclick="adjustScore(3, 100)">+ $100</button>
+      <button onclick="adjustScore(3, -100)">- $100</button>
+      <button onclick="adjustScore(3, 500)">+ $500</button>
+      <button onclick="adjustScore(3, -500)">- $500</button>
+    </div>
+    
+    <button onclick="finishGame()">SHOW FINAL RESULTS</button>
+
+
+  </div>
+
+</section>
+
+<!-- GAME COMPLETE -->
+<section id="gameComplete" class="hidden">
+
+  <h1>GAME COMPLETE!</h1>
+
+  <h2>Final Scores</h2>
+
+  <p id="finalScores"></p>
+
+  <h2 id="winner"></h2>
+
+  <button onclick="location.reload()">NEW GAME</button>
+
+</section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
