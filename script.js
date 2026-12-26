@@ -10,7 +10,7 @@ const round1Categories = [
   "What is That",
   "Movie Months",
   "World Events",
-  "Sports"
+  "Sports 2nd Place"
 ];
 
 
@@ -55,35 +55,36 @@ const round1Questions = [
   ],
 
   [
-    ["What is this?", "Silver stocks"],
-    ["In what year did World War II end?", "1945"],
-    ["Which civilization built the pyramids of Giza?", "The Egyptians"],
-    ["Who was known as the Maid of Orleans?", "Joan of Arc"],
-    ["Where did the Renaissance begin?", "Italy"]
+    ["What is this?", "Santa Photo"],
+    ["Who is this?", "Steve (smiling)"],
+    ["What is this?", "Blind Hockey"],
+    ["What is this?", "Telestrations"],
+    ["What is this?", "Kagami Mochi (mochi snowman also acceptable)"]
   ],
 
   [
-    ["Who played Jack in Titanic?", "Leonardo DiCaprio"],
-    ["What is the snowman's name in Frozen?", "Olaf"],
-    ["Which movie features Darth Vader?", "Star Wars"],
-    ["What is the cowboy's name in Toy Story?", "Woody"],
-    ["Which superhero is known as the Dark Knight?", "Batman"]
+    ["What month did Avengers: Doomsday release?", "December (18th)"],
+    ["What month did The Odyssey release?", "July (17th)"],
+    ["What month did Toy Story 5 release?", "June (19th)"],
+    ["What month did Project Hail Mary release?", "March (20th)"],
+    ["What month did Coyote vs Acme release?", "August (28th)"]
+  ],
+
+   
+  [
+    ["Which football player married Taylor Swift this July?", "Travis Kelce"],
+    ["Which Canadian astronaut circled the moon in April?", "Jeremy Hansen"],
+    ["Who is the current pope?", "Pope Leo XIV"],
+    ["Two of these natural disasters struck Venuzuela in June", "Earthquakes"],
+    ["What country adopted the Euro in 2026?", "Bulgaria"]
   ],
 
   [
-    ["What is the capital of France?", "Paris"],
-    ["What is the largest ocean?", "Pacific Ocean"],
-    ["Which country has the city of Tokyo?", "Japan"],
-    ["What is the smallest continent?", "Australia"],
-    ["Which river runs through Egypt?", "The Nile"]
-  ],
-
-  [
-    ["How many players are on a soccer team?", "11"],
-    ["How many rings are on the Olympic flag?", "5"],
-    ["In which sport is the term love used?", "Tennis"],
-    ["What sport uses a puck?", "Hockey"],
-    ["How many bases are on a baseball field?", "4"]
+    ["Which team lost the Super Bowl?", "New England Patriots"],
+    ["Which country placed second at the 2026 Winter Olympics?", "United States"],
+    ["Who did the Milwaukee Brewers defeat in October to win the 2026 World Series?", "Tampa Bay Rays"],
+    ["Which team did the New York Knicks defeat in the 2026 NBA playoffs?", "San Antonio Spurs"],
+    ["Which team lost to the Golden State Valkyries in the 2026 WNBA playoff finals?", "Atlanta Dream"]
   ]
 
 ];
@@ -102,7 +103,7 @@ const round2Questions = [
   ],
 
   [
-    ["What year was the first Santa Pic taken?", "1966"],
+    ["What year was the first Santa Pic taken?", "1966","","images/steveeee.jpg"],
    ["What year was Willa born?", "2017"],
    ["What year was YouTube created?", "2005"],
     ["What year did we do an escape room at Casa Loma?", "2022","","images/PXL_20220711_011528571.jpg"],
@@ -126,11 +127,11 @@ const round2Questions = [
   ],
 
   [
-    ["Stoutland", "No"],
-    ["Hydreigon", "Yes"],
-    ["Goodra", "Yes"],
-    ["Charizard", "No"],
-    ["Applin", "Yes"]
+    ["Stoutland", "No", "images/stoutland.jpg"],
+    ["Hydreigon", "Yes", "images/hydreigon.jpg"],
+    ["Goodra", "Yes", "images/godra.png"],
+    ["Charizard", "No", "images/charizard.png"],
+    ["Applin", "Yes", "images/applin.png"]
   ]
 
 ];
