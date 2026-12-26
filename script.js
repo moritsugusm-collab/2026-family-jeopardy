@@ -17,7 +17,7 @@ const round1Categories = [
 // ROUND 2 CATEGORIES
 
 const round2Categories = [
-  "Animals",
+  "Hockey",
   "Music",
   "Food & Drink",
   "Television",
@@ -28,59 +28,6 @@ const round2Categories = [
 // Current categories
 
 let categories = round1Categories;
-
-/* =================================
-   BLITZ QUESTIONS - ROUND 2 SPORTS
-================================= */
-
-const blitzQuestions = [
-
-  // $200 BLITZ
-  [
-    ["What sport is played at Wimbledon?", "Tennis", "", ""],
-    ["How many players are on a basketball team on the court?", "5", "", ""],
-    ["What colour card means a player is sent off in soccer?", "Red", "", ""],
-    ["In which sport would you perform a slam dunk?", "Basketball", "", ""],
-    ["How many holes are in a standard round of golf?", "18", "", ""]
-  ],
-
-  // $400 BLITZ
-  [
-    ["What country invented judo?", "Japan", "", ""],
-    ["How many rings are on the Olympic flag?", "5", "", ""],
-    ["What trophy is awarded to NHL champions?", "Stanley Cup", "", ""],
-    ["In which sport is a shuttlecock used?", "Badminton", "", ""],
-    ["How many points is a touchdown worth?", "6", "", ""]
-  ],
-
-  // $600 BLITZ
-  [
-    ["What is the maximum score with three darts in one turn?", "180", "", ""],
-    ["Which country hosts the Tour de France?", "France", "", ""],
-    ["What is the national sport of Japan?", "Sumo wrestling", "", ""],
-    ["How many players are on a baseball team in the field?", "9", "", ""],
-    ["What sport uses the terms birdie and eagle?", "Golf", "", ""]
-  ],
-
-  // $800 BLITZ
-  [
-    ["What is the diameter of a basketball hoop in inches?", "18", "", ""],
-    ["Which country won the first FIFA World Cup?", "Uruguay", "", ""],
-    ["In which sport would you use a foil, épée or sabre?", "Fencing", "", ""],
-    ["How many minutes are in a standard professional soccer match?", "90", "", ""],
-    ["What is the term for three strikes in a row in bowling?", "Turkey", "", ""]
-  ],
-
-  // $1000 BLITZ
-  [
-    ["Which athlete is nicknamed The Lightning Bolt?", "Usain Bolt", "", ""],
-    ["What is the only Grand Slam tennis tournament played on clay?", "French Open", "", ""],
-    ["In which sport is the Ryder Cup contested?", "Golf", "", ""],
-    ["What country hosted the 2016 Summer Olympics?", "Brazil", "", ""],
-    ["How many events are in a decathlon?", "10", "", ""]
-  ]
-
-];
 
 /*
 Each question uses this format:
@@ -147,11 +94,11 @@ const round1Questions = [
 const round2Questions = [
 
   [
-    ["What is the largest planet?", "Jupiter"],
-    ["What is the chemical symbol for gold?", "Au"],
-    ["What is the hardest natural substance?", "Diamond"],
-    ["What is the process of plants making food?", "Photosynthesis"],
-    ["What is the closest large galaxy to the Milky Way?", "Andromeda"]
+    ["Who won the 2026 PWHL playoffs?", "Montreal Victorie"],
+    ["Who went first overall in the 2026 NHL draft?", "Gavin McKenna"],
+    ["What team is currently last in the NHL Metropolitan Division?", "Pittsburgh Penguins"],
+    ["What team won the 2025-2026 President's Trophy?", "Colorado Avalanche"],
+    ["Who scored the overtime goal in the 2026 Olympic Women's Gold Medal Game?", "Megan Keller"]
   ],
 
   [
