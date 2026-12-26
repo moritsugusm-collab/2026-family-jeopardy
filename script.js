@@ -49,13 +49,13 @@ const round1Questions = [
   [
     ["What day was Thanksgiving at Bachan’s?", "October 11"],
     ["What day was Moritsugu Baseball in 2026?", "August 9"],
-    ["What day was my grad party?", "June 19", images/PXL_20220711_011528571.jpg],
-    ["What day was the Japanese Canadian Monument Opening Ceremony?", "October 3","images/PXL_20220711_011528571.jpg"],
-    ["What is the closest star to Earth?", "The Sun"]
+    ["What day was my grad party?", "June 19"],
+    ["What day was the Japanese Canadian Monument Opening Ceremony?", "October 3"],
+    ["What day did Sue and Nicole visit the Big Nickel?", "Sepember 2"]
   ],
 
   [
-    ["Who was the first US president?", "George Washington"],
+    ["What is this?", "Silver stocks"],
     ["In what year did World War II end?", "1945"],
     ["Which civilization built the pyramids of Giza?", "The Egyptians"],
     ["Who was known as the Maid of Orleans?", "Joan of Arc"],
