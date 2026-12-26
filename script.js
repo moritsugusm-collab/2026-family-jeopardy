@@ -18,10 +18,10 @@ const round1Categories = [
 
 const round2Categories = [
   "Hockey",
-  "Music",
-  "Food & Drink",
-  "Television",
-  "Literature"
+  "What Year?",
+  "Game Challenge",
+  "Billboard Odd 100",
+  "Dragon Type Pokemon"
 ];
 
 
@@ -102,35 +102,35 @@ const round2Questions = [
   ],
 
   [
-    ["Who was the first woman to fly solo across the Atlantic?", "Amelia Earhart"],
-    ["In what year did the Berlin Wall fall?", "1989"],
-    ["Who was the first emperor of Rome?", "Augustus"],
-    ["Which ship sank in 1912?", "Titanic"],
-    ["Who painted the Mona Lisa?", "Leonardo da Vinci"]
+    ["What year was the first Santa Pic taken?", "1966"],
+   ["What year was Willa born?", "2017"],
+   ["What year was YouTube created?", "2005"],
+    ["What year did we do an escape room at Casa Loma?", "2022"],
+    ["What year was the first Muppets Show episode released?", "1976"]
   ],
 
   [
-    ["Which movie features Forrest Gump?", "Forrest Gump"],
-    ["Who directed Jurassic Park?", "Steven Spielberg"],
-    ["What is the fictional African country in Black Panther?", "Wakanda"],
-    ["Which actor played Iron Man?", "Robert Downey Jr."],
-    ["What is Harry Potter's owl called?", "Hedwig"]
+    ["Solve a Wordle", "-"],
+    ["Solve a Mini Crossword", "-"],
+    ["Solve a Connections", "-"],
+    ["Solve a Mini Crossword in under 35 seconds", "-"],
+    ["Where's Waldo?", "-"]
   ],
 
   [
-    ["What is the capital of Australia?", "Canberra"],
-    ["Which country has the most natural lakes?", "Canada"],
-    ["What is the longest river in South America?", "Amazon River"],
-    ["Which continent contains the Sahara Desert?", "Africa"],
-    ["What is the capital of South Korea?", "Seoul"]
+    ["Stateside (Pinkpantheress and Zara Larsson) \n expectations (Olivia Rodrigo ft Chappel Roan) \n When Did You Get Hot (Sabrina Carpenter) \n The Fate of Ophelia (Taylor Swift)", "expectations (Olivia Rodrigo and Chappel Roan)"],
+    ["Last Christmas (Wham!) \n Snowman (Sia) \n The Christmas Song (Merry Christmas to You) (Nat King Cole) \n Santa Tell Me (Ariana Grande)", "Snowman (Sia)"],
+    ["Animal (KATSEYE) \n Lush Life (Zara Larsson) \n Swim (BTS) \n Change My Mind (Riley Green)", "Animal (Katseye)"],
+    ["Hit the Wall (Gracie Abrams) \n So Easy (To Fall in Love) (Olivia Dean) \n Click Clack Symphony (RAYE) \n Tit For Tat (Tate McRae)", "Click Clack Symphony (RAYE)"],
+    ["I Had Some Help (Post Malone & Morgan Wallen) \n Boston (Stella Lefty) \n Days Like These (Luke Combs) \n Brunette (Tucker Wetmore)", "I Had Some Help (Post Malone & Morgan Wallen)"]
   ],
 
   [
-    ["How many holes are in a standard golf round?", "18"],
-    ["What country is credited with inventing table tennis?", "England"],
-    ["How many points is a touchdown worth?", "6"],
-    ["What sport uses a pommel horse?", "Gymnastics"],
-    ["How long is an Olympic swimming pool?", "50 metres"]
+    ["Stoutland", "No"],
+    ["Hydreigon", "Yes"],
+    ["Goodra", "Yes"],
+    ["Charizard", "No"],
+    ["Applin", "Yes"]
   ]
 
 ];
