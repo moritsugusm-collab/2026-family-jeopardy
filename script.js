@@ -6,10 +6,10 @@
 // ROUND 1 CATEGORIES
 
 const round1Categories = [
-  "Science",
-  "History",
-  "Movies",
-  "Geography",
+  "What Day",
+  "What is That",
+  "Movie Months",
+  "World Events",
   "Sports"
 ];
 
@@ -39,7 +39,7 @@ Each question uses this format:
   "Answer image (optional)"
 ]
 
-Image paths are relative to docs/.
+Image paths are relative to.
 */
 
 // ROUND 1
@@ -47,10 +47,10 @@ Image paths are relative to docs/.
 const round1Questions = [
 
   [
-    ["What planet is known as the Red Planet?", "Mars"],
-    ["What gas do plants absorb?", "Carbon dioxide"],
-    ["What is H2O commonly called?", "Water"],
-    ["What is the center of an atom called?", "The nucleus"],
+    ["What day was Thanksgiving at Bachan’s?", "October 11"],
+    ["What day was Moritsugu Baseball in 2026?", "August 9"],
+    ["What day was my grad party?", "June 19", images/PXL_20220711_011528571.jpg],
+    ["What day was the Japanese Canadian Monument Opening Ceremony?", "October 3","images/PXL_20220711_011528571.jpg"],
     ["What is the closest star to Earth?", "The Sun"]
   ],
 
