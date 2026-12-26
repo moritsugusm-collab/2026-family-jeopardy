@@ -105,7 +105,7 @@ const round2Questions = [
     ["What year was the first Santa Pic taken?", "1966"],
    ["What year was Willa born?", "2017"],
    ["What year was YouTube created?", "2005"],
-    ["What year did we do an escape room at Casa Loma?", "2022"],
+    ["What year did we do an escape room at Casa Loma?", "2022","","images/PXL_20220711_011528571.jpg"],
     ["What year was the first Muppets Show episode released?", "1976"]
   ],
 
